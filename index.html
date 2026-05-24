@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Reminder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+
+    <section class="screen active" id="q1">
+      <div class="card">
+        <img src="sticker1.png" class="main-sticker" alt="sticker 1" />
+
+        <h1>Dünən Ədalətlə əlaqə saxlamısınızmı?</h1>
+
+        <div class="buttons">
+          <button onclick="loadingGoTo('q2')">Hə ✅</button>
+          <button class="no-btn" onclick="danger('q1')">Yox ❌</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="q2">
+      <div class="card">
+        <img src="sticker2.png" class="main-sticker" alt="sticker 2" />
+
+        <h1>Ədalətə göndərməli olduğunuz şeyi xatırlayırsınızmı?</h1>
+
+        <div class="buttons">
+          <button onclick="loadingGoTo('sad')">Hə ✅</button>
+          <button class="no-btn" onclick="goTo('q3')">Yox 🚫</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="q3">
+      <div class="card">
+        <video class="main-video" autoplay muted loop playsinline>
+          <source src="video1.MP4" type="video/mp4" />
+        </video>
+
+        <h1>Project göndərməli idinizmi?</h1>
+
+        <div class="buttons">
+          <button onclick="loadingGoTo('sad')">Bəli ✅</button>
+          <button class="no-btn" onclick="danger('q3')">Xeyr ❌</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen loading-screen" id="loading">
+      <div class="loading-card">
+        <div class="loader"></div>
+        <h1>Checking project status...</h1>
+        <p>Sistem cavabı analiz edir.</p>
+      </div>
+    </section>
+
+    <section class="screen danger-screen" id="danger">
+      <div class="danger-box">
+        <div class="alarm">🚨</div>
+        <h1>SYSTEM DETECTED SUSPICIOUS ACTIVITY</h1>
+        <p>Bu cavab sistem tərəfindən qəbul edilmədi.</p>
+      </div>
+    </section>
+
+    <section class="screen" id="sad">
+      <div class="sad-card">
+
+        <div class="media-row">
+          <img src="adalat.png" alt="Adalat" class="profile-img" />
+
+          <video class="side-video" autoplay muted loop playsinline>
+            <source src="video2.MP4" type="video/mp4" />
+          </video>
+        </div>
+
+        <h1>Bro is trying to stay patient...</h1>
+        <p>Project hələ də gözlənilir.</p>
+
+        <button onclick="goTo('final')">continue...</button>
+      </div>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="final-card">
+
+        <div class="stickers">
+          <img src="sticker11.png" class="floating-sticker s1" alt="sticker 11" />
+          <img src="sticker12.png" class="floating-sticker s2" alt="sticker 12" />
+          <img src="sticker13.png" class="floating-sticker s3" alt="sticker 13" />
+          <img src="sticker11.png" class="floating-sticker s4" alt="sticker 11" />
+          <img src="sticker12.png" class="floating-sticker s5" alt="sticker 12" />
+          <img src="sticker13.png" class="floating-sticker s6" alt="sticker 13" />
+        </div>
+
+        <h1>
+          Zəhmət olmasa deadline-ları qaçırıb<br />
+          Ədaləti şübhəyə salmayın.
+        </h1>
+
+        <a class="whatsapp-btn" href="https://wa.me/994557900545" target="_blank">
+          project göndərərək vəziyyəti düzəlt
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
